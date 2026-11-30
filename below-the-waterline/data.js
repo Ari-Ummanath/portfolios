@@ -1,16 +1,24 @@
 /* Below the Waterline: shared data. LIVE is updated by the weekly refresh. */
 const LIVE = {
-  edition: 1,
-  updated: "2026-11-17",
+  edition: 3,
+  updated: "2026-11-30",
   feed: [
+    {d:"2026-11-29", tag:"Finance", t:"Gulf News reports that Dubai's DEWA and ACWA signed two agreements in November worth Dh1.76 billion for Phase Two of the Hassyan desalination project (about 272,000 cubic metres a day). It also reports the XPRIZE Water Scarcity has reached its semi-final stage.", s:["gn29"]},
+    {d:"2026-11-23", tag:"Diplomacy", t:"The UN General Assembly adopted by consensus a UAE- and Senegal-tabled resolution mandating UN Water Conferences every three years, according to the UAE Ministry of Foreign Affairs. Tajikistan is to host the next conference in 2028.", s:["mofa23"]},
+    {d:"2026-11-22", tag:"Diplomacy", t:"COP31 closed in Antalya after a record 44 hours of overtime with no cover decision: the proposed “Antalya Pact” was not adopted, and unresolved items pass to COP32 in Addis Ababa in 2027. Australia's Chris Bowen, President of Negotiations, called the result “very disappointing”; Health Policy Watch's report does not mention water.", s:["hpw"]},
+    {d:"2026-11-21", tag:"Security", t:"Bahrain says an Iranian strike set a civilian industrial facility ablaze; the IRGC said it targeted US Patriot radars at two bases. Reports do not say water infrastructure was hit this time, but Bahrain's desalination was struck in March–April, and Bahrain says Iran resumed strikes on 13 November.", s:["dne"]},
+    {d:"2026-11-19", tag:"Innovation", t:"The Mohamed bin Zayed Water Initiative will launch “Water Lab”, showcasing more than 50 water technologies at the conference. The winner of the US$119 million XPRIZE Water Scarcity, aimed at sustainable desalination, is due to be announced there.", s:["natwl","gnwl"]},
+    {d:"2026-11-17", tag:"Diplomacy", t:"UAE President Sheikh Mohamed says the conference will help shape “a more sustainable future”. The National reports the programme's three daily themes and a first-ever dialogue dedicated to investment and finance.", s:["nat17"]},
+    {d:"2026-11", tag:"Process", t:"The Secretariat's information note for participants (A/CONF.240/2026/INF/1) is now posted; no draft outcome document is listed yet.", s:["docs"]},
     {d:"2026-11-17", tag:"Diplomacy", t:"COP31 is under way in Antalya (9–20 November), with Australia presiding over negotiations. Its outcomes will shape the climate-water agenda delegates bring to Abu Dhabi.", s:["gt","dcceew"]},
     {d:"2026-11-18", tag:"Logistics", t:"Registration closes for UN system participants. Accredited stakeholder registration closed on 13 November.", s:["unpage"]},
+    {d:"2026-11-18", tag:"Security", t:"The chair of the UAE Cyber Security Council told the World Police Summit that Iran-linked groups used “wiper” malware in attempts on electricity, water and desalination systems, which he said were stopped. The claims were not independently confirmed in the reports, which differ on whether the attacks were state-run or by proxy groups.", s:["nat18","gn18"]},
     {d:"2026-11-02", tag:"Security", t:"US strikes on Iran's Qeshm Island, site of a desalination plant hit in March. The UAE says it will be better prepared for any resumption of hostilities.", s:["rferl","shehabi"]},
-    {d:"2026-10", tag:"Process", t:"The General Assembly sets further modalities for plenary and dialogue timing (A/81/L.10).", s:["docs"]},
-    {d:"2026-09-07", tag:"Finance", t:"Host country highlights First Abu Dhabi Bank's commitment to mobilise AED 100 billion in blue finance.", s:["ktinv"]},
     {d:"2026-12-08", tag:"Ahead", t:"Water.org co-founders Matt Damon and Gary White are due to announce new commitments on The Oasis main stage.", s:["waterorg"]}
   ],
   log: [
+    {d:"2026-11-30", t:"Weekly refresh: General Assembly resolution making UN Water Conferences triennial (Tajikistan 2028), UAE cyber chief's unconfirmed claim of Iran-linked wiper attempts on water and desalination, Hassyan desalination Phase Two deal; no new physical attack on water infrastructure found for 23–30 November; four sources added; three oldest feed items retired."},
+    {d:"2026-11-23", t:"Weekly refresh: COP31's no-deal close, renewed Iranian strikes on Bahrain (no reported water damage), UAE host announcements incl. Water Lab and the XPRIZE Water Scarcity, a Sydney recycled-water deal for data centres; six sources added."},
     {d:"2026-11-17", t:"Redesigned as a multi-page site with an interactive intro; a possible solution added for each of the six dialogues."},
     {d:"2026-11-17", t:"First published: five-line brief, three lenses, stakeholder views, watchlist and 44 sources."}
   ],
@@ -24,6 +32,8 @@ const LIVE = {
     {item:"Blue finance", target:"AED 100 billion", owner:"First Abu Dhabi Bank", st:"pledge", s:["ktinv"]},
     {item:"Abu Dhabi Global Water Platform", target:"US$2 billion; 10 million people by 2030", owner:"Abu Dhabi Fund for Development", st:"pledge", s:["kt140"]},
     {item:"Water.org Group announcements", target:"New commitments and partnerships, 8 Dec", owner:"Water.org Group", st:"watch", s:["waterorg"]},
+    {item:"XPRIZE Water Scarcity", target:"US$119m prize; winner announced at the conference", owner:"XPRIZE, Mohamed bin Zayed Water Initiative", st:"watch", s:["natwl","gnwl"]},
+    {item:"Regular UN Water Conferences", target:"Every three years; next in Tajikistan, 2028", owner:"UN General Assembly", st:"done", s:["mofa23"]},
     {item:"Data-centre water disclosure", target:"No common standard yet; see the security lens", owner:"Governments, operators", st:"watch", s:["unuai","rystad"]}
   ]
 };
@@ -176,6 +186,40 @@ SRC.cpC = {url:"https://sdgs.un.org/sites/default/files/2026-09/26-01378%20ATT%2
 SRC.cpE = {url:"https://sdgs.un.org/sites/default/files/2026-09/26-01383%20ATT%20Concept%20Paper%20UNWC_IDE.pdf",
   note:`United Nations, “Interactive Dialogue E: Water in Multilateral Processes,” concept paper (advance unedited, 2026),`,
   bib:`United Nations. “Interactive Dialogue E: Water in Multilateral Processes.” Concept paper. Advance unedited version, 2026.`};
+
+/* Added 2026-11-23 */
+SRC.hpw = {url:"https://healthpolicy-watch.news/cop31-consensus-collapse-at-climate-summit/",
+  note:`K. Rifat Hossain, Elaine Ruth Fletcher, and Sophia Samantaroy, “COP31 Climate Summit That Could Not Say ‘Fossil Fuels’ Ends with No Deal,” <i>Health Policy Watch</i>, November 23, 2026, accessed November 23, 2026,`,
+  bib:`Hossain, K. Rifat, Elaine Ruth Fletcher, and Sophia Samantaroy. “COP31 Climate Summit That Could Not Say ‘Fossil Fuels’ Ends with No Deal.” <i>Health Policy Watch</i>, November 23, 2026. Accessed November 23, 2026.`};
+SRC.dne = {url:"https://dailynewsegypt.com/2026/11/22/egypt-condemns-attacks-on-bahrain-after-strike-sets-industrial-facility-ablaze/",
+  note:`“Egypt Condemns Attacks on Bahrain after Strike Sets Industrial Facility Ablaze,” <i>Daily News Egypt</i>, November 22, 2026, accessed November 23, 2026,`,
+  bib:`“Egypt Condemns Attacks on Bahrain after Strike Sets Industrial Facility Ablaze.” <i>Daily News Egypt</i>, November 22, 2026. Accessed November 23, 2026.`};
+SRC.natwl = {url:"https://www.thenationalnews.com/news/uae/2026/11/19/mohamed-bin-zayed-water-initiative-to-launch-water-lab-platform-at-un-water-conference/",
+  note:`“Mohamed bin Zayed Water Initiative to Launch Water Lab Platform at UN Water Conference,” <i>The National</i>, November 19, 2026, accessed November 23, 2026,`,
+  bib:`“Mohamed bin Zayed Water Initiative to Launch Water Lab Platform at UN Water Conference.” <i>The National</i>, November 19, 2026. Accessed November 23, 2026.`};
+SRC.gnwl = {url:"https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-showcase-50-innovations-at-un-water-conference-to-combat-global-scarcity-1.500753337",
+  note:`Rahf Youssef, “Abu Dhabi to Showcase 50+ Innovations at UN Water Conference to Combat Global Scarcity,” <i>Gulf News</i>, November 19, 2026, with WAM, accessed November 23, 2026,`,
+  bib:`Youssef, Rahf. “Abu Dhabi to Showcase 50+ Innovations at UN Water Conference to Combat Global Scarcity.” <i>Gulf News</i>, November 19, 2026. Accessed November 23, 2026.`};
+SRC.nat17 = {url:"https://www.thenationalnews.com/news/uae/2026/11/17/president-sheikh-mohamed-says-abu-dhabi-water-conference-will-help-shape-more-sustainable-future/",
+  note:`“President Sheikh Mohamed Says Abu Dhabi Water Conference to Help Shape ‘More Sustainable Future,’” <i>The National</i>, November 17, 2026, updated November 18, 2026, accessed November 23, 2026,`,
+  bib:`“President Sheikh Mohamed Says Abu Dhabi Water Conference to Help Shape ‘More Sustainable Future.’” <i>The National</i>, November 17, 2026. Updated November 18, 2026. Accessed November 23, 2026.`};
+SRC.conexa = {url:"https://w.media/conexa-to-invest-au250m-in-recycled-water-network-to-supply-nextdcs-s4-sydney/",
+  note:`Simon Dux, “coNEXA to Invest AU$250m in Recycled Water Network to Supply NextDC's S4 Sydney,” <i>W.Media</i>, October 29, 2026, accessed November 23, 2026,`,
+  bib:`Dux, Simon. “coNEXA to Invest AU$250m in Recycled Water Network to Supply NextDC's S4 Sydney.” <i>W.Media</i>, October 29, 2026. Accessed November 23, 2026.`};
+
+/* Added 2026-11-30 */
+SRC.mofa23 = {url:"https://www.mofa.gov.ae/en/MediaHub/News/2026/11/23/uae-Water-Conferences",
+  note:`UAE Ministry of Foreign Affairs, “UN General Assembly Adopts, by Consensus, Landmark UAE-tabled Resolution Establishing Regular Water Conferences Every Three Years,” news release, November 23, 2026, accessed November 30, 2026,`,
+  bib:`UAE Ministry of Foreign Affairs. “UN General Assembly Adopts, by Consensus, Landmark UAE-tabled Resolution Establishing Regular Water Conferences Every Three Years.” News release, November 23, 2026. Accessed November 30, 2026.`};
+SRC.nat18 = {url:"https://www.thenationalnews.com/news/uae/2026/11/18/uae-cybersecurity-chief-on-methods-iran-used-to-target-nation-during-conflict/",
+  note:`Ali Al Shouk, “Iran's Malware Attacks on UAE Attempt to Destroy Data, Cybersecurity Chief Says,” <i>The National</i>, November 18, 2026, updated November 19, 2026, accessed November 30, 2026,`,
+  bib:`Al Shouk, Ali. “Iran's Malware Attacks on UAE Attempt to Destroy Data, Cybersecurity Chief Says.” <i>The National</i>, November 18, 2026. Updated November 19, 2026. Accessed November 30, 2026.`};
+SRC.gn18 = {url:"https://gulfnews.com/uae/uae-traces-cyberattacks-to-40-terror-groups-says-cybersecurity-chief-1.500753281",
+  note:`Aghaddir Ali, “UAE Traces Cyberattacks to 40 Terror Groups, Says Cybersecurity Chief,” <i>Gulf News</i>, updated November 19, 2026, accessed November 30, 2026,`,
+  bib:`Ali, Aghaddir. “UAE Traces Cyberattacks to 40 Terror Groups, Says Cybersecurity Chief.” <i>Gulf News</i>. Updated November 19, 2026. Accessed November 30, 2026.`};
+SRC.gn29 = {url:"https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-host-un-water-conference-in-partnership-with-senegal-1.500765133",
+  note:`Abdulla Rasheed, “Abu Dhabi to Host UN Water Conference in Partnership with Senegal,” <i>Gulf News</i>, updated November 29, 2026, accessed November 30, 2026,`,
+  bib:`Rasheed, Abdulla. “Abu Dhabi to Host UN Water Conference in Partnership with Senegal.” <i>Gulf News</i>. Updated November 29, 2026. Accessed November 30, 2026.`};
 
 const STRATA_URL = "strata/index.html";
 
