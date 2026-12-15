@@ -1,22 +1,23 @@
 /* Below the Waterline: shared data. LIVE is updated by the weekly refresh. */
 const LIVE = {
-  edition: 5,
-  updated: "2026-12-14",
+  edition: 6,
+  updated: "2026-12-15",
   feed: [
+    {d:"2026-12-14", tag:"Outcome", t:"The Earth Negotiations Bulletin's final summary says the conference was gavelled closed at 7:35 pm on 10 December after adopting its draft report, with almost 12,000 participants and a summary of proceedings rather than a negotiated text. Its analysis warns the conference “risks joining a long list of disappointing conferences” unless pledges are delivered; the next conference, in Dushanbe on 4–6 May 2028, is expected to adopt a Dushanbe Water Framework.", s:["enb25"]},
+    {d:"2026-12-14", tag:"Conflict", t:"The ENB summary records Latvia, Lebanon and Iran urging states not to use water as a weapon of war, Iran saying sanctions disrupt maintenance of water infrastructure, and Argentina rejecting a “security” framing for water. India said it holds the Indus Waters Treaty “in abeyance”, while Pakistan said the treaty still binds India.", s:["enb25"]},
+    {d:"2026-12-10", tag:"Finance", t:"Reuters reports the World Bank announced 18 new national water compacts (37 in total) and that Water Forward reached 61.5 million people in its first year against a 400 million target for 2030; CIFF pledged US$152 million for four African countries. It describes the Senegal–Mauritania aquifer deal as West Africa's first joint groundwater agreement, serving more than 20 million people, and reports Kazakhstan and Uzbekistan agreed to jointly monitor a shared aquifer.", s:["reut10"]},
+    {d:"2026-12-07", tag:"Australia", t:"A UNSW-led report counts about 165 data centres operating in Australia and 225 proposed, and finds existing rules give regulators few ways to assess the combined water and power impact of several large sites. It recommends enforceable national minimum standards.", s:["unsw07"]},
     {d:"2026-12-12", tag:"Security", t:"The Critical Threats Project and ISW report that the IRGC Navy likely attacked a vessel near Khasab, Oman, on 11 December, and that Saudi air defences intercepted Houthi missiles and drones over Riyadh. Their update does not mention water or desalination infrastructure.", s:["ctp12"]},
     {d:"2026-12-11", tag:"Finance", t:"The UAE co-host says its US$43.2 billion in water financing comes from 10 announcements, including AED 54 billion (US$14.7 billion) from five UAE banks and First Abu Dhabi Bank's reaffirmed AED 100 billion blue-finance target to 2035. Smart Water Magazine notes no breakdown or timeframe was published, that it is unclear how much is new money, and that the bank figure sits within an existing AED 1 trillion pledge.", s:["uae11","swm11"]},
-    {d:"2026-12-10", tag:"Outcome", t:"The conference closed without a negotiated text: its formal outcome is a summary of proceedings by the two Presidents, and a negotiated water framework is due in Dushanbe, Tajikistan, in 2028. The National reports UAE official Abdulla Balalaa said 61 countries had endorsed an “Abu Dhabi Water Declaration on Water for Shared Prosperity”; its text was not found on UN pages checked.", s:["swm11","enbhub","nat08b"]},
+    {d:"2026-12-10", tag:"Outcome", t:"The conference closed without a negotiated text: its formal outcome is a summary of proceedings by the two Presidents, and a negotiated water framework is due in Dushanbe, Tajikistan, in 2028. The ENB summary confirms 61 countries endorsed an “Abu Dhabi Declaration on Water for Shared Prosperity”, an endorsement list rather than a negotiated UN text.", s:["swm11","enb25","nat08b"]},
     {d:"2026-12-10", tag:"Cooperation", t:"UN News reports that Senegal, The Gambia, Guinea-Bissau and Mauritania signed an agreement to jointly manage their shared aquifer basin, and that Ireland became the 64th party to the UN Water Convention. Finland launched a “100 Parties by 2030” initiative, while Türkiye cautioned against wider accession.", s:["unn10","enb23"]},
     {d:"2026-12-10", tag:"Conflict", t:"In the dialogues, Switzerland said water infrastructure “must never be targeted during conflicts”, Latvia called for respecting international law in armed conflict, and Ukraine sought help to repair damage from Russian attacks, according to the Earth Negotiations Bulletin. No negotiated language on the issue was produced.", s:["enb24"]},
-    {d:"2026-12-09", tag:"Pacific", t:"Tuvalu's Prime Minister Feleti Teo linked water security to “the future statehood of Tuvalu”, Solomon Islands called for a global water security pact, and Tonga and Fiji urged grant-based finance; Tonga has declared a drought emergency expected to last to June 2027. Canada, also speaking for Australia, called for policy coherence on the water–food–energy nexus.", s:["pacnews09","enb23","enb24"]},
+    {d:"2026-12-09", tag:"Pacific", t:"Tuvalu's Prime Minister Feleti Teo linked water security to “the future statehood of Tuvalu”, Solomon Islands called for a global water security pact, and Tonga and Fiji urged grant-based finance; Tonga has declared a drought emergency expected to last to June 2027. Canada, also speaking for Australia, called for policy coherence on the water–food–energy nexus, and the ENB summary notes Australia as an early donor to the Pacific Resilience Facility.", s:["pacnews09","enb23","enb25"]},
     {d:"2026-12-08", tag:"Finance", t:"Water.org and the World Bank Group launched Blue Access, a coalition aiming to bring US$10 billion of new investment and reach 100 million people with safe water and sanitation over five years; Khaleej Times reports US$53 million in catalytic funding so far. The World Bank's Ajay Banga said its Water Forward initiative targets 400 million people by 2030.", s:["ap08","kt08"]},
-    {d:"2026-12-08", tag:"Security", t:"Opening the conference, UN Secretary-General António Guterres said water must “never” be used as a weapon of war and that demand from AI data centres is “adding new strains”. He urged every major AI company to disclose its carbon, water and land footprint and to power all data centres with renewable energy by 2030.", s:["unn08","natg08"]},
-    {d:"2026-12-06", tag:"Security", t:"Gulf News reports a Houthi-claimed projectile hit an office tower in Riyadh and a tanker was struck near the Strait of Hormuz, amid a US naval blockade of Iranian ports and no peace deal. The report mentions oil infrastructure, airports and towers as targets, not water or desalination plants; Britain's MI6 chief warned the same day that Iran's actions could restart the war.", s:["gn06","nat06"]},
-    {d:"2026-12-05", tag:"Process", t:"UAE Assistant Foreign Minister Abdulla Balalaa told Aletihad that details of initiatives and partnerships will be announced according to the official programme. The UN documentation page now carries the official versions of the six dialogue concept papers; no draft outcome document is listed.", s:["alet05","docs"]},
-    {d:"2026-12-03", tag:"Diplomacy", t:"The UAE's UN ambassador, Mohamed Abushahab, told UN News the conference will be judged on “what we do once we leave” and expects new memorandums, agreements and pacts in Abu Dhabi. UN News reports that after Tajikistan in 2028, the conferences will be held every three years from 2031.", s:["unn03"]},
-    {d:"2026-12-01", tag:"Finance", t:"The National reports that Water.org and the Abu Dhabi-based Global Climate Finance Centre have launched a Water Finance Framework that aims to identify funding for 192 projects across 40 nations; Matt Damon is due to speak on the opening day.", s:["nat01"]}
+    {d:"2026-12-08", tag:"Security", t:"Opening the conference, UN Secretary-General António Guterres said water must “never” be used as a weapon of war and that demand from AI data centres is “adding new strains”. He urged every major AI company to disclose its carbon, water and land footprint and to power all data centres with renewable energy by 2030.", s:["unn08","natg08"]}
   ],
   log: [
+    {d:"2026-12-15", t:"Post-conference wording pass and refresh: pages now describe the conference in the past tense; added the ENB final summary (close, participants, analysis, Dushanbe 4–6 May 2028), conflict statements, Reuters on World Bank compacts and Water Forward progress, a UNSW report on Australian data-centre rules; Abu Dhabi Declaration confirmed (61 countries, not negotiated) and moved to delivered; three scorecard rows added; three sources added; four oldest feed items retired."},
     {d:"2026-12-14", t:"Post-conference refresh: closing outcomes added (no negotiated text; Presidents' summary; negotiated framework due Dushanbe 2028), the UAE's US$43.2 billion package and its unpublished breakdown, Blue Access (US$10 billion, 100 million people), Water Forward, Egypt–Japan Flagships, the four-country West African aquifer agreement, Ireland joining the Water Convention, Guterres' call for AI water disclosure, conflict and Pacific statements; no reported attack on water infrastructure 7–12 December; scorecard updated with eight new rows and two items moved from watch; thirteen sources added; seven oldest feed items and the pre-conference note retired."},
     {d:"2026-12-07", t:"Weekly refresh on the eve of the conference: UAE ambassador's remarks and the 2031 start of the triennial cycle, Water Finance Framework (192 projects, 40 nations), UN figures on water-related conflict, official concept papers posted with no draft outcome document listed, Houthi and Hormuz incidents with no reported hit on water infrastructure; Water Finance Framework added to the scorecard; six sources added; five oldest feed items retired."},
     {d:"2026-11-30", t:"Weekly refresh: General Assembly resolution making UN Water Conferences triennial (Tajikistan 2028), UAE cyber chief's unconfirmed claim of Iran-linked wiper attempts on water and desalination, Hassyan desalination Phase Two deal; no new physical attack on water infrastructure found for 23–30 November; four sources added; three oldest feed items retired."},
@@ -26,7 +27,7 @@ const LIVE = {
   ],
   scorecard: [
     {item:"UN water conventions", target:"100 parties by 2030; the Water Convention reached 64 when Ireland joined", owner:"Member States", st:"target", s:["cpD","unn10","enb23"]},
-    {item:"Negotiated water framework", target:"No negotiated text in Abu Dhabi; adoption due at the Dushanbe conference, 2028", owner:"Member States", st:"target", s:["enbhub","enb23"]},
+    {item:"Dushanbe Water Framework", target:"No negotiated text in Abu Dhabi; framework due for adoption in Dushanbe, 4–6 May 2028", owner:"Member States", st:"target", s:["enb25","reut10"]},
     {item:"Public water spending", target:"Double to 0.5% of GDP in developing countries", owner:"Governments", st:"target", s:["cpF"]},
     {item:"Private mobilisation", target:"At least US$1 private per US$1 public", owner:"MDBs, investors", st:"target", s:["cpF"]},
     {item:"Workforce", target:"At least 1% of water investment to capacity development", owner:"Governments, donors", st:"target", s:["cpF"]},
@@ -37,11 +38,13 @@ const LIVE = {
     {item:"Blue finance", target:"AED 100 billion (US$27.2 billion) by 2035, reaffirmed at the conference", owner:"First Abu Dhabi Bank", st:"pledge", s:["ktinv","uae11"]},
     {item:"Abu Dhabi Global Water Platform", target:"US$1 billion initial allocation, aiming to mobilise US$2 billion; about 10 million people", owner:"Abu Dhabi Fund for Development", st:"pledge", s:["kt140","swm11"]},
     {item:"Blue Access coalition", target:"US$10 billion; 100 million people over five years (US$53 million catalytic funding so far)", owner:"Water.org Group, World Bank Group and partners", st:"pledge", s:["ap08","kt08"]},
-    {item:"Water Forward", target:"400 million people by 2030; 18 countries outlined national commitments", owner:"World Bank Group, partner countries", st:"pledge", s:["ap08","uae11","nat08b"]},
+    {item:"Water Forward", target:"400 million people by 2030; 61.5 million reached in year one; 37 country compacts (18 new)", owner:"World Bank Group, partner countries", st:"pledge", s:["ap08","reut10"]},
     {item:"Flagships for Blue Planet", target:"Six initiatives worth more than US$3.5 billion", owner:"Egypt, Japan", st:"pledge", s:["unn10","swm11"]},
     {item:"Trachoma elimination", target:"US$250 million raised toward US$300 million, 24 countries", owner:"MBZ Foundation, CIFF, ELMA, Gates Foundation", st:"pledge", s:["uae11","swm11"]},
-    {item:"Shared aquifer agreement", target:"Joint management of a shared aquifer basin", owner:"Senegal, The Gambia, Guinea-Bissau, Mauritania", st:"done", s:["unn10","swm11"]},
-    {item:"Abu Dhabi Water Declaration", target:"61 endorsing countries reported by a UAE official; text not found on UN pages", owner:"UAE, Senegal", st:"watch", s:["nat08b"]},
+    {item:"Shared aquifer agreement", target:"Joint management of the Senegal–Mauritania aquifer basin, serving more than 20 million people", owner:"Senegal, The Gambia, Guinea-Bissau, Mauritania", st:"done", s:["unn10","reut10"]},
+    {item:"Shared aquifer monitoring", target:"Joint monitoring of a shared aquifer", owner:"Kazakhstan, Uzbekistan", st:"done", s:["reut10"]},
+    {item:"CIFF water and sanitation", target:"US$152 million in four African countries; 1.4 million people", owner:"Children's Investment Fund Foundation", st:"pledge", s:["reut10"]},
+    {item:"Abu Dhabi Declaration on Water for Shared Prosperity", target:"Endorsed by 61 countries; an endorsement list, not a negotiated UN text", owner:"UAE, Senegal, endorsing countries", st:"done", s:["enb25","nat08b"]},
     {item:"XPRIZE Water Scarcity", target:"US$119m prize; 38 semifinalists in testing, no winner reported at the conference", owner:"XPRIZE, Mohamed bin Zayed Water Initiative", st:"watch", s:["natwl","gn09"]},
     {item:"Water Finance Framework", target:"Identify funding for 192 projects across 40 nations", owner:"Water.org, Global Climate Finance Centre", st:"pledge", s:["nat01"]},
     {item:"Regular UN Water Conferences", target:"Tajikistan 2028, then every three years from 2031", owner:"UN General Assembly", st:"done", s:["mofa23","unn03"]},
@@ -296,6 +299,17 @@ SRC.gn09 = {url:"https://gulfnews.com/uae/abu-dhabi/mohamed-bin-zayed-water-init
   note:`Rahf Youssef, “Mohamed bin Zayed Water Initiative Unites Innovators to Tackle Global Water Challenges,” <i>Gulf News</i>, updated December 9, 2026, accessed December 14, 2026,`,
   bib:`Youssef, Rahf. “Mohamed bin Zayed Water Initiative Unites Innovators to Tackle Global Water Challenges.” <i>Gulf News</i>. Updated December 9, 2026. Accessed December 14, 2026.`};
 
+/* Added 2026-12-15 */
+SRC.enb25 = {url:"https://enb.iisd.org/2026-un-water-conference-summary",
+  note:`Delia Paul et al., “Summary of the 2026 UN Water Conference: 8–10 December 2026,” <i>Earth Negotiations Bulletin</i> 3, no. 25 (December 14, 2026), accessed December 15, 2026,`,
+  bib:`Paul, Delia, Anju Sharma, Denise Young, and Lynn Wagner. “Summary of the 2026 UN Water Conference: 8–10 December 2026.” <i>Earth Negotiations Bulletin</i> 3, no. 25 (December 14, 2026). Accessed December 15, 2026.`};
+SRC.reut10 = {url:"https://www.thestar.com.my/news/world/2026/12/11/un-water-conference-draws-billions-in-financing-plans-but-focus-turns-to-delivery",
+  note:`Sarah El Safty, “UN Water Conference Draws Billions in Financing Plans, but Focus Turns to Delivery,” Reuters, December 10, 2026, republished by <i>The Star</i>, December 11, 2026, accessed December 15, 2026,`,
+  bib:`El Safty, Sarah. “UN Water Conference Draws Billions in Financing Plans, but Focus Turns to Delivery.” Reuters, December 10, 2026. Republished by <i>The Star</i>, December 11, 2026. Accessed December 15, 2026.`};
+SRC.unsw07 = {url:"https://www.unsw.edu.au/newsroom/news/2026/12/australia-data-centre-boom-exposes-gaps-in-planning-rules-new-report",
+  note:`Melissa Lyne and Elva Darnell, “Australia's Data Centre Boom Exposes Gaps in Planning Rules: New Report,” UNSW Newsroom, December 7, 2026, accessed December 15, 2026,`,
+  bib:`Lyne, Melissa, and Elva Darnell. “Australia's Data Centre Boom Exposes Gaps in Planning Rules: New Report.” UNSW Newsroom, December 7, 2026. Accessed December 15, 2026.`};
+
 const STRATA_URL = "strata/index.html";
 
 /* ============ DIALOGUES: one-line summary + a possible solution ============ */
@@ -375,7 +389,7 @@ const STAKE = [
     value:[`Water-dependent sectors support 1.7 billion jobs.[cpF]`,`Skills are a bottleneck money alone cannot fix.`]},
   {id:"sec", label:"Security & defence", icon:"◆",
     stake:[`Desalination supplies 90–99% of drinking water in Bahrain, Kuwait and Qatar.[shehabi]`,`State actors have pre-positioned in water-sector networks.[cisa]`],
-    watch:[`Whether outcome documents address attacks on water infrastructure.[cpD]`,`Cyber resilience funding for small utilities.[secaff]`],
+    watch:[`Whether the Dushanbe Water Framework addresses attacks on water infrastructure; Abu Dhabi produced no negotiated text.[enb25]`,`Cyber resilience funding for small utilities.[secaff]`],
     value:[`Water-conflict events rose to a record 420 in 2024; prevention is cheaper than response.[pifact]`,`Allied threat-sharing already covers water systems.[acsc]`]},
   {id:"pub", label:"The public", icon:"●",
     stake:[`Inadequate water, sanitation and hygiene causes at least 1.4 million deaths a year.[cpA]`,`In 7 of 10 households without water on premises, women and girls fetch it.[cpA]`],
@@ -388,12 +402,12 @@ SRC.cisc = {url:"https://www.cisc.gov.au/information-for-your-industry/water-and
   bib:`Cyber and Infrastructure Security Centre. “SOCI Act 2018 for Water and Sewerage.” Australian Government, Department of Home Affairs. Accessed November 17, 2026.`};
 
 /* ============ SOLUTIONS: recommendations by lens ============ */
-const SOL_WHEN = {now:"Before 8 Dec", year:"Within 12 months", y2030:"By 2030"};
+const SOL_WHEN = {now:"Now", year:"Within 12 months", y2030:"By 2030"};
 const SOL_LENS = {security:"Water as security", conflict:"Water and conflict", aus:"Australia & Indo-Pacific"};
 const SOL = [
   {id:"s1", lens:"security", when:"now", who:["Gulf states","UN & multilateral"],
     title:"Treat desalination as a civilian lifeline",
-    act:"Use the Abu Dhabi outcome to reaffirm that drinking-water infrastructure is protected under international humanitarian law, and pair it with practical resilience: back-up storage, interconnected supply and rapid repair plans for the plants cities depend on.",
+    act:"Build on the calls made in Abu Dhabi by writing into the Dushanbe Water Framework that drinking-water infrastructure is protected under international humanitarian law, and pair it with practical resilience: back-up storage, interconnected supply and rapid repair plans for the plants cities depend on.",
     why:"Desalination supplies 90–99% of drinking water in Bahrain, Kuwait and Qatar, and plants were reported hit in 2026.[shehabi] AP reported that more than 90% of the Gulf's desalinated water comes from just 56 plants, and that the Geneva Conventions prohibit attacking such infrastructure.[ap]"},
   {id:"s2", lens:"security", when:"now", who:["Utilities & operators","Governments"],
     title:"Close the exposed-controller gap",
@@ -424,9 +438,9 @@ const SOL = [
     act:"Start joint mapping and monitoring of shared aquifers, the step that comes before any agreement on use.",
     why:"Only about 10 agreements cover specific transboundary aquifers worldwide.[cpD]"},
   {id:"a1", lens:"aus", when:"now", who:["Australia"],
-    title:"Carry the Pacific from Antalya to Abu Dhabi",
-    act:"As COP31's President of Negotiations, Australia brings the Pacific's climate priorities into the water conference, framing Pacific water security as climate adaptation rather than aid.",
-    why:"Australia holds the President of Negotiations role for COP31.[dcceew] Five million people in the Pacific lack basic drinking water.[unicefpac]"},
+    title:"Carry the Pacific from Abu Dhabi to Dushanbe",
+    act:"Having held COP31's President of Negotiations role, Australia carries the Pacific's climate priorities into the follow-up to Abu Dhabi and the Dushanbe Water Framework, framing Pacific water security as climate adaptation rather than aid.",
+    why:"Australia held the President of Negotiations role for COP31.[dcceew] Five million people in the Pacific lack basic drinking water.[unicefpac]"},
   {id:"a2", lens:"aus", when:"y2030", who:["Australia","Pacific partners"],
     title:"Make a Pacific water commitment with numbers",
     act:"Announce a measurable Pacific water and sanitation commitment, delivered through existing partners such as the Australian Water Partnership and the Pacific Water and Wastewater Association, with a public annual scorecard.",
