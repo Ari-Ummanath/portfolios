@@ -45,7 +45,7 @@
 <script src="data.js"></script>
 <script>
 renderChrome("stakeholders.html");
-document.getElementById("head").innerHTML=pageHead("04","Six seats at the table","Pick a seat. Each view sets out what is at stake, what to watch in Abu Dhabi, and where the value is.","Stakeholders");
+document.getElementById("head").innerHTML=pageHead("04","Six seats at the table","Pick a seat. Each view sets out what is at stake, what to watch after Abu Dhabi, and where the value is.","Stakeholders");
 drawWaves();
 const NS="http://www.w3.org/2000/svg";
 function el(t,a,p,txt){ const e=document.createElementNS(NS,t); for(const k in a) e.setAttribute(k,a[k]); if(txt!=null) e.textContent=txt; p.appendChild(e); return e; }
@@ -63,7 +63,7 @@ function pick(i){
   svg.querySelectorAll(".seat").forEach(g=>g.setAttribute("aria-pressed",+g.dataset.i===i));
   const s=STAKE[i], li=a=>a.map(x=>`<li>${withRefs(x)}</li>`).join("");
   document.getElementById("who").textContent=s.label;
-  document.getElementById("cols").innerHTML=`<div class="reveal"><h3>What's at stake</h3><ul>${li(s.stake)}</ul></div><div class="reveal" style="animation-delay:.06s"><h3>Watch in Abu Dhabi</h3><ul>${li(s.watch)}</ul></div><div class="reveal" style="animation-delay:.12s"><h3>Where the value is</h3><ul>${li(s.value)}</ul></div>`;
+  document.getElementById("cols").innerHTML=`<div class="reveal"><h3>What's at stake</h3><ul>${li(s.stake)}</ul></div><div class="reveal" style="animation-delay:.06s"><h3>Watch next</h3><ul>${li(s.watch)}</ul></div><div class="reveal" style="animation-delay:.12s"><h3>Where the value is</h3><ul>${li(s.value)}</ul></div>`;
   if(READY) paintRefs(document.getElementById("cols"));
 }
 pick(0); paintRefs(); READY=true;

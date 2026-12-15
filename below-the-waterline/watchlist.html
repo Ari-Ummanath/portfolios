@@ -38,7 +38,7 @@
       <div class="counts" id="counts"></div>
       <div class="filters" id="filters" role="group" aria-label="Filter by status"></div>
       <div class="scroll-x"><table class="table"><thead><tr><th scope="col">Item</th><th scope="col">Target or pledge</th><th scope="col">Owner</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table></div>
-      <p class="mono muted" style="margin-top:1rem">Target: proposed in an official concept paper · Pledged: announced by an actor · Watch: expected in Abu Dhabi · Delivered: confirmed by a source</p>
+      <p class="mono muted" style="margin-top:1rem">Target: proposed in an official concept paper · Pledged: announced by an actor · Watch: expected or not yet confirmed · Delivered: confirmed by a source</p>
     </div>
   </section>
   <section class="block notes" aria-labelledby="h-notes"><div class="wrap"><h2 id="h-notes" style="font-size:1.4rem;margin-bottom:1rem">Notes</h2><ol id="notes"></ol></div></section>
@@ -47,7 +47,7 @@
 <script src="data.js"></script>
 <script>
 renderChrome("watchlist.html");
-document.getElementById("head").innerHTML=pageHead("05","What would count as success","Measurable targets and pledges already on the table. The status of each item is updated as announcements are made.","Accountability watchlist");
+document.getElementById("head").innerHTML=pageHead("05","What would count as success","Measurable targets, and the pledges and outcomes announced in Abu Dhabi. Each status is updated as delivery is confirmed.","Accountability watchlist");
 drawWaves();
 const LAB={target:"Target",pledge:"Pledged",watch:"Watch",done:"Delivered"};
 const n=k=>LIVE.scorecard.filter(r=>r.st===k).length;
