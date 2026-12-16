@@ -15,7 +15,7 @@ Live site: **https://ari-ummanath.github.io/portfolios/**
 | `companion-briefs/` | Companion Briefs |
 | `grand-prix/` | Is the Grand Prix Worth It? |
 | `real-selectors/` | The Real Selectors |
-| `below-the-waterline/` | Below the Waterline (with the Strata simulator in `strata/`) |
+| `below-the-waterline/` | Below the Waterline (with the Strata simulator in `strata/` and four interactive briefs in `briefs/`) |
 | `firebreak/` | Firebreak: an AI-assisted DNA screening gateway for Australia |
 
 ## How to update anything (no software needed)
