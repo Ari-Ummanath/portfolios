@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who owns the rain</title>
+<meta name="claude:search" content="A one-page interactive policy brief on governing rain enhancement and cloud seeding across borders. Readers see a 30-second summary, a table of existing international frameworks, and three clickable options from a quick win to a bold move. Styled like a newspaper explainer with a desert-and-rain illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f12);--ink:light-dark(#121417,#eef0f2);--mute:light-dark(#555b63,#a7adb5);--line:light-dark(#e3e5e8,#262a30);--field:light-dark(#1d5fd0,#16397a);--fink:#ffffff;--acc:light-dark(#1d5fd0,#8fb8ff);--soft:light-dark(#eef4ff,#141b2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+a{color:var(--acc)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
+.fn{font-size:11px;vertical-align:super;text-decoration:none;font-weight:600;padding:0 2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<style>
+.hero{background:var(--field);color:var(--fink);padding-block:clamp(40px,7vw,96px)}.hero>div{max-width:900px}
+.hero .who{font-size:14px;opacity:.85;margin:0 0 14px}
+.hero h1{font-size:clamp(34px,5.4vw,60px);margin-bottom:.35em}
+.hero .lead{font-size:18px;max-width:34em;margin:0 0 18px}
+.hero svg{width:100%;height:auto;display:block;border-radius:14px}
+.read{display:inline-flex;gap:10px;flex-wrap:wrap}
+.read a{background:var(--fink);color:var(--field);padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.read a.alt{background:transparent;color:var(--fink);border:1.5px solid var(--fink)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:8px}nav a:hover,nav a:focus-visible{background:var(--soft)}
+</style>
+<header class="band hero"><div>
+<p class="who">Brief · Prepared for the National Center of Meteorology (UAE) · Arpitha (Ari) Ummanath · December 2026</p>
+<h1>The UAE leads rain enhancement. It can lead the rules too.</h1>
+<p class="lead">Rain enhancement is the closest thing the world has to a superpower. Superpowers usually need rules, and no framework yet covers peaceful seeding that may affect a neighbour.</p>
+<div class="read"><a href="#tldr">30-second version</a><a class="alt" href="#options">Jump to the three options</a></div>
+</div></header>
+<nav class="scroll" aria-label="Sections"><a href="#tldr">In 30 seconds</a><a href="#today">What exists</a><a href="#gap">The gap</a><a href="#options">Options</a><a href="#sources">Sources</a></nav>
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.tl ul{margin:0;padding-left:1.1em}.tl li{margin-bottom:.55em}
+.stats{display:grid;gap:12px}
+.stat{background:var(--soft);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:700 clamp(28px,3.6vw,40px)/1 'Space Grotesk',sans-serif;color:var(--acc);margin-bottom:6px}
+.stat span{font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.tl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="tldr"><div class="wrap tl"><div><h2>In 30 seconds</h2><ul><li>NCM has run seeding operations since 1990 and has managed the UAE Research Program for Rain Enhancement Science since 2015.<a class="fn" href="#s1" aria-label="Source 1">1</a></li><li>WMO&#x27;s 2025 conference recorded the field moving from whether seeding works to building it into operations, and called for governance to keep pace.<a class="fn" href="#s2" aria-label="Source 2">2</a></li><li>Existing instruments ban hostile use or give voluntary guidance. None sets duties between states for peaceful seeding.<a class="fn" href="#s3" aria-label="Source 3">3</a><a class="fn" href="#s4" aria-label="Source 4">4</a><a class="fn" href="#s5" aria-label="Source 5">5</a></li><li>The fix is trust: a public record, a Gulf notification protocol, then a model code the UAE launches.</li></ul></div><div class="stats"><div class="stat"><b>1990</b><span>UAE seeding operations begin<a class="fn" href="#s1" aria-label="Source 1">1</a></span></div><div class="stat"><b>14</b><span>research grants awarded over five cycles<a class="fn" href="#s1" aria-label="Source 1">1</a></span></div><div class="stat"><b>78</b><span>states party to ENMOD as of 2022, which covers hostile use only<a class="fn" href="#s3" aria-label="Source 3">3</a></span></div></div></div></section>
+<style>
+section h2{font-size:clamp(24px,3vw,32px)}
+section p{max-width:68ch}
+section:nth-of-type(even){background:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.bars{display:grid;gap:10px;max-width:760px;margin:14px 0}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bt{height:22px;background:var(--line);border-radius:6px;overflow:hidden}.bt i{display:block;height:100%;background:var(--acc)}
+.bv{font-weight:600;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="today"><div class="wrap"><h2>Four instruments touch weather modification. None was built for peaceful seeding that affects a neighbour.</h2><div class="scroll"><table class="stack"><thead><tr><th>Instrument</th><th>What it covers</th><th>What it leaves open</th></tr></thead><tbody><tr><td>ENMOD Convention (in force 1978)</td><td>Bans hostile or military environmental modification with widespread, long-lasting or severe effects.<a class="fn" href="#s3" aria-label="Source 3">3</a></td><td>Peaceful use that harms a neighbour; how to judge hostile intent.</td></tr><tr><td>UNEP Decision 8/7/A (1980)</td><td>Non-binding provisions for cooperation between states, including recording and sharing technical information.<a class="fn" href="#s4" aria-label="Source 4">4</a></td><td>Never developed into binding rules; written for 1980 technology.</td></tr><tr><td>WMO Statement on Weather Modification (2025)</td><td>Scientific guidance. WMO neither promotes nor discourages seeding, and asks for prior evaluation of new or large-scale seeding agents.<a class="fn" href="#s5" aria-label="Source 5">5</a></td><td>No duties between states and no process for disputes.</td></tr><tr><td>Customary international law</td><td>A duty to minimise the risk of significant transboundary harm. Scholars argue large programmes need transboundary impact assessment.<a class="fn" href="#s6" aria-label="Source 6">6</a></td><td>Not yet tested on a seeding dispute.</td></tr></tbody></table></div></div></section><section class="band" id="gap"><div class="wrap"><h2>The missing piece is trust: no shared way to show what seeding did and did not do.</h2><ul><li><b>Rules.</b> No binding framework covers peaceful seeding that may affect another state's rainfall.<a class="fn" href="#s3" aria-label="Source 3">3</a></li><li><b>Attribution.</b> No agreed standard shows whether seeding changed rainfall downwind.<a class="fn" href="#s5" aria-label="Source 5">5</a></li><li><b>Public trust.</b> After the April 2024 storms, NCM stated it conducted no seeding during the event, and independent experts agreed seeding did not cause the floods. Speculation spread anyway.<a class="fn" href="#s7" aria-label="Source 7">7</a><a class="fn" href="#s8" aria-label="Source 8">8</a></li><li><b>Politics.</b> Iran has accused Israel of stealing its water through cloud seeding, which shows how quickly rainfall becomes a political claim.<a class="fn" href="#s3" aria-label="Source 3">3</a></li></ul></div></section>
+<style>
+#options{background:var(--field);color:var(--fink)}
+#options a{color:var(--fink)}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.tabs button{font:600 16px/1.3 'Space Grotesk',sans-serif;text-align:left;padding:14px 16px;min-height:44px;border-radius:12px;border:1.5px solid var(--fink);background:transparent;color:var(--fink);cursor:pointer}
+.tabs button small{display:block;font:500 13px Inter,sans-serif;opacity:.85;margin-bottom:4px}
+.tabs button[aria-selected=true]{background:var(--fink);color:var(--field)}
+.tabs button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.panel{background:var(--bg);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}
+.panel h3{font-size:24px}.panel dl{margin:0;display:grid;gap:10px}.panel dt{font-size:13px;color:var(--mute)}.panel dd{margin:0;font-weight:600}
+.panel a{color:var(--acc)}
+.ladder{display:flex;gap:6px;margin-top:14px}.ladder i{flex:1;height:8px;border-radius:4px;background:var(--line)}.ladder i.on{background:var(--acc)}
+@media(max-width:700px){.tabs{grid-template-columns:1fr}.panel{grid-template-columns:1fr}}
+</style>
+<section class="band" id="options"><div class="wrap">
+<h2>Three ways to use this</h2><p>From a quick win to a bold move. Each one builds on the last.</p>
+<div class="tabs" role="tablist" aria-label="Options"><button role="tab" id="t0" aria-selected="true" data-i="0"><small>Quick win</small>A public seeding record</button><button role="tab" id="t1" aria-selected="false" data-i="1"><small>Scalable</small>A Gulf notification protocol</button><button role="tab" id="t2" aria-selected="false" data-i="2"><small>Bold</small>A model code for peaceful seeding</button></div>
+<div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+</div></section>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+.cta{background:var(--soft);border-radius:14px;padding:20px}
+.cta p{margin:0 0 12px}.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{border:1.5px solid var(--acc);border-radius:999px;padding:9px 14px;text-decoration:none;font-weight:600;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center}
+#sources ol{font-size:14px;color:var(--mute);padding-left:1.4em;max-width:none}#sources li{margin-bottom:8px;overflow-wrap:anywhere}#sources li:target{background:var(--soft);color:var(--ink);border-radius:6px}
+@media(max-width:700px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about"><div>
+<h2>About the author</h2>
+<p>I research water as a security issue. My live, fully sourced response to the conference is <a href="https://ari-ummanath.github.io/portfolios/below-the-waterline/">Below the Waterline</a>, which includes Strata, a simulation of water insecurity across 5,000 years. I have also written for ASPI's <a href="https://www.aspi.org.au/strategist-posts/women-are-integral-to-closing-australias-defence-workforce-gap/">The Strategist</a>.</p>
+<p><b>Arpitha (Ari) Ummanath</b><br>Policy researcher | Australian National University<br><a href="https://ari-ummanath.github.io/portfolios/">Portfolio</a> | <a href="https://www.linkedin.com/in/arpitha-u-62549a2ba/">LinkedIn</a></p>
+</div><div class="cta"><p><b>Next step.</b> I&#x27;d be glad to develop any of these options into a fuller paper. Fifteen minutes would be enough to hear which is most useful to NCM.</p>
+<div class="links"><a href="https://ari-ummanath.github.io/portfolios/">Portfolio</a><a href="https://www.linkedin.com/in/arpitha-u-62549a2ba/">LinkedIn</a><a href="https://ari-ummanath.github.io/portfolios/below-the-waterline/">Below the Waterline</a></div></div></div></section>
+<section class="band" id="sources"><div class="wrap"><h2>Sources</h2><p class="note">Select a number in the text to jump to its source.</p><ol><li id="s1">World Meteorological Organization, "A Decade Revolutionizing Rain Enhancement Science and Applications," July 11, 2025, <a href="https://wmo.int/media/magazine-article/decade-revolutionizing-rain-enhancement-science-and-applications">wmo.int</a>.</li><li id="s2">World Meteorological Organization, "Shaping the Future of Weather Modification: Science, Responsibility and Global Cooperation," December 23, 2025, <a href="https://wmo.int/node/38141">wmo.int</a>.</li><li id="s3">Tracy Raczek, "Geoengineering: Reining in the Weather Warriors," <i>The World Today</i>, Chatham House, February 15, 2022, <a href="https://www.chathamhouse.org/2022/02/geoengineering-reining-weather-warriors">chathamhouse.org</a>.</li><li id="s4">UNEP Governing Council, "Provisions for Co-operation between States in Weather Modification," Decision 8/7/A, April 29, 1980, <a href="https://digitallibrary.un.org/record/42518">digitallibrary.un.org</a>.</li><li id="s5">World Meteorological Organization, "WMO Statement on Weather Modification," June 14, 2025, <a href="https://wmo.int/content/wmo-statement-weather-modification">wmo.int</a>.</li><li id="s6">Manon Simon, Jan McDonald, and Kerryn Brent, "Transboundary Implications of China's Weather Modification Programme," <i>Transnational Environmental Law</i> (2023), <a href="https://www.cambridge.org/core/journals/transnational-environmental-law/article/transboundary-implications-of-chinas-weather-modification-programme/1165CCF111AD9F356EA7969F0F689B64">cambridge.org</a>.</li><li id="s7">"UAE Denies Cloud Seeding Took Place before Severe Dubai Floods," CNBC, April 17, 2024, <a href="https://www.cnbc.com/2024/04/17/uae-denies-cloud-seeding-took-place-before-severe-dubai-floods.html">cnbc.com</a>.</li><li id="s8">"Did Cloud Seeding Cause Dubai Floods? Why Experts Say No," Al Jazeera, April 18, 2024, <a href="https://www.aljazeera.com/news/2024/4/18/was-cloud-seeding-responsible-for-the-floodings-in-dubai">aljazeera.com</a>.</li><li id="s9">World Meteorological Organization, "UAE Research Program for Rain Enhancement Science Opens 6th Cycle for Innovative Proposals," February 11, 2025, <a href="https://wmo.int/media/news-from-members/uae-research-program-rain-enhancement-science-opens-6th-cycle-innovative-proposals">wmo.int</a>.</li></ol></div></section>
+<script>{
+const O=[{"kind": "Quick win", "title": "A public seeding record", "what": "Publish the date, area, flights and seeding agent for each operation a few days after it happens. When a storm sparks claims, NCM can answer with evidence instead of a statement.", "why": "It turns the next rumour into a lookup, at almost no cost.", "first": "Publish the last 12 months of operations as a simple online log.", "effort": "Weeks"}, {"kind": "Scalable", "title": "A Gulf notification protocol", "what": "Agree with neighbouring states to give notice before large operations and to share results, building on the 1980 UNEP provisions. NCM's research grant network gives it partners to start with.", "why": "Neighbours who are told first are far less likely to cry foul later.", "first": "Propose a pilot with one neighbouring meteorological service.", "effort": "Months"}, {"kind": "Bold", "title": "A model code for peaceful seeding", "what": "Propose a transboundary code of practice through WMO, with an agreed method for attribution, and launch it at the International Rain Enhancement Forum in Abu Dhabi.<a class=\"fn\" href=\"#s9\" aria-label=\"Source 9\">9<\/a>", "why": "The country that writes the first rules sets the norm everyone else follows.", "first": "Table a draft with WMO's Expert Team on Weather Modification.", "effort": "1\u20132 years"}];
+const P=document.getElementById('panel'),B=[...document.querySelectorAll('.tabs button')];
+const esc=s=>s;
+function show(i){const o=O[i];B.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+P.innerHTML='<div><h3>'+o.title+'</h3><p>'+o.what+'</p><div class="ladder" aria-hidden="true">'+[0,1,2].map(k=>'<i class="'+(k<=i?'on':'')+'"></i>').join('')+'</div></div><dl><dt>Why it works</dt><dd>'+o.why+'</dd><dt>First step</dt><dd>'+o.first+'</dd><dt>Effort</dt><dd>'+o.effort+'</dd></dl>';}
+B.forEach((b,i)=>{b.addEventListener('click',()=>show(i));b.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){const n=(i+(ev.key==='ArrowRight'?1:2))%3;B[n].focus();show(n);}});});
+show(0);
+}</script>
+</body></html>

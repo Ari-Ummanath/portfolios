@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond India rice brief</title>
+<meta name="claude:search" content="A one-page interactive brief on scaling water-saving direct-seeded rice in Bangladesh and Sri Lanka. Readers see a 30-second summary, bar comparisons of how rice is sown in each country, and three clickable options. Illustrated with a flooded paddy beside a direct-seeded field.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f12);--ink:light-dark(#121417,#eef0f2);--mute:light-dark(#555b63,#a7adb5);--line:light-dark(#e3e5e8,#262a30);--field:light-dark(#2f7d32,#17401a);--fink:#ffffff;--acc:light-dark(#2f7d32,#8fdc92);--soft:light-dark(#eef7ea,#121a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+a{color:var(--acc)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
+.fn{font-size:11px;vertical-align:super;text-decoration:none;font-weight:600;padding:0 2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<style>
+.hero{background:var(--field);color:var(--fink);padding-block:clamp(40px,7vw,96px)}.hero>div{max-width:900px}
+.hero .who{font-size:14px;opacity:.85;margin:0 0 14px}
+.hero h1{font-size:clamp(34px,5.4vw,60px);margin-bottom:.35em}
+.hero .lead{font-size:18px;max-width:34em;margin:0 0 18px}
+.hero svg{width:100%;height:auto;display:block;border-radius:14px}
+.read{display:inline-flex;gap:10px;flex-wrap:wrap}
+.read a{background:var(--fink);color:var(--field);padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.read a.alt{background:transparent;color:var(--fink);border:1.5px solid var(--fink)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:8px}nav a:hover,nav a:focus-visible{background:var(--soft)}
+</style>
+<header class="band hero"><div>
+<p class="who">Brief · Prepared for Bayer CropScience (India, Bangladesh &amp; Sri Lanka) · Arpitha (Ari) Ummanath · December 2026</p>
+<h1>Bangladesh and Sri Lanka need two different rice strategies.</h1>
+<p class="lead">Bayer&#x27;s direct-seeded rice plans focus on India.<a class="fn" href="#s1" aria-label="Source 1">1</a> Bangladesh fits that playbook. Sri Lanka does not: almost all of its rice is already sown directly, so the gain there is precision, not a switch.</p>
+<div class="read"><a href="#tldr">30-second version</a><a class="alt" href="#options">Jump to the three options</a></div>
+</div></header>
+<nav class="scroll" aria-label="Sections"><a href="#tldr">In 30 seconds</a><a href="#split">Two markets</a><a href="#bd">Bangladesh</a><a href="#lk">Sri Lanka</a><a href="#options">Options</a><a href="#sources">Sources</a></nav>
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.tl ul{margin:0;padding-left:1.1em}.tl li{margin-bottom:.55em}
+.stats{display:grid;gap:12px}
+.stat{background:var(--soft);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:700 clamp(28px,3.6vw,40px)/1 'Space Grotesk',sans-serif;color:var(--acc);margin-bottom:6px}
+.stat span{font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.tl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="tldr"><div class="wrap tl"><div><h2>In 30 seconds</h2><ul><li>Bangladesh: direct seeding covers only about 8% of rice area, and northern groundwater is falling about 50.8 cm a year.<a class="fn" href="#s2" aria-label="Source 2">2</a><a class="fn" href="#s3" aria-label="Source 3">3</a></li><li>Sri Lanka: broadcasting already accounts for about 97% of the crop. The barriers are row-seeding equipment and pre-plant weed control.<a class="fn" href="#s5" aria-label="Source 5">5</a><a class="fn" href="#s6" aria-label="Source 6">6</a><a class="fn" href="#s7" aria-label="Source 7">7</a></li><li>Bangladesh eased its hybrid rice registration rules in July 2025, and Bayer already holds about 18% of the hybrid market there.<a class="fn" href="#s8" aria-label="Source 8">8</a><a class="fn" href="#s9" aria-label="Source 9">9</a></li><li>Three options: a northwest Bangladesh pilot, a Sri Lanka precision package, and one regional water-productivity story.</li></ul></div><div class="stats"><div class="stat"><b>~8%</b><span>of Bangladesh&#x27;s rice area is direct-seeded<a class="fn" href="#s2" aria-label="Source 2">2</a></span></div><div class="stat"><b>~97%</b><span>of Sri Lanka&#x27;s rice is already broadcast-sown<a class="fn" href="#s5" aria-label="Source 5">5</a></span></div><div class="stat"><b>50.8 cm</b><span>yearly groundwater fall in northern Bangladesh<a class="fn" href="#s3" aria-label="Source 3">3</a></span></div></div></div></section>
+<style>
+section h2{font-size:clamp(24px,3vw,32px)}
+section p{max-width:68ch}
+section:nth-of-type(even){background:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.bars{display:grid;gap:10px;max-width:760px;margin:14px 0}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bt{height:22px;background:var(--line);border-radius:6px;overflow:hidden}.bt i{display:block;height:100%;background:var(--acc)}
+.bv{font-weight:600;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="split"><div class="wrap"><h2>Share of rice that is already sown directly</h2><div class="bars"><div class="bar"><span class="bl">Bangladesh</span><span class="bt"><i style="width:8%"></i></span><span class="bv">~8%</span></div><div class="bar"><span class="bl">Sri Lanka</span><span class="bt"><i style="width:97%"></i></span><span class="bv">~97%</span></div></div><p class="note">Bangladesh: IRRI, 2025.<a class="fn" href="#s2" aria-label="Source 2">2</a> Sri Lanka: Department of Agriculture, broadcasting share in the 2019/20 Maha season (97.8%) and 2020 Yala season (96.4%).<a class="fn" href="#s5" aria-label="Source 5">5</a></p></div></section><section class="band" id="bd"><div class="wrap"><h2>Bangladesh: the India playbook, adapted</h2><ul><li><b>Water stress.</b> In the north, groundwater is falling by about 50.8 cm a year as farmers pump deep wells to irrigate.<a class="fn" href="#s3" aria-label="Source 3">3</a></li><li><b>Where it fits.</b> The drought-prone northwest and the eastern hills suit direct seeding. The flood-prone northeastern <i>haor</i> wetlands do not.<a class="fn" href="#s2" aria-label="Source 2">2</a></li><li><b>Barriers.</b> Cold damage to emerging seedlings is a major obstacle, along with labour shortages and high irrigation costs.<a class="fn" href="#s4" aria-label="Source 4">4</a></li><li><b>Policy opening.</b> Updated hybrid rice registration rules in July 2025 aim to bring in more varieties.<a class="fn" href="#s8" aria-label="Source 8">8</a> Bayer's ~18% hybrid share is a base for bundling seed with direct-seeding support.<a class="fn" href="#s9" aria-label="Source 9">9</a></li></ul></div></section><section class="band" id="lk"><div class="wrap"><h2>Sri Lanka: precision, not a switch</h2><ul><li><b>The real gap is precision.</b> Most seed is broadcast at random rather than sown in rows. Row seeding gives better weed control and seedling density, but few farmers use it because of the cost and difficulty of getting implements.<a class="fn" href="#s6" aria-label="Source 6">6</a></li><li><b>Weeds are the bottleneck.</b> Zero tillage, which saves time, labour and fuel, is rarely practised because broad-spectrum pre-plant herbicides are limited.<a class="fn" href="#s7" aria-label="Source 7">7</a></li><li><b>The fit for Bayer.</b> Weed management and row-seeding support, not the full transition package used in India.</li></ul></div></section>
+<style>
+#options{background:var(--field);color:var(--fink)}
+#options a{color:var(--fink)}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.tabs button{font:600 16px/1.3 'Space Grotesk',sans-serif;text-align:left;padding:14px 16px;min-height:44px;border-radius:12px;border:1.5px solid var(--fink);background:transparent;color:var(--fink);cursor:pointer}
+.tabs button small{display:block;font:500 13px Inter,sans-serif;opacity:.85;margin-bottom:4px}
+.tabs button[aria-selected=true]{background:var(--fink);color:var(--field)}
+.tabs button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.panel{background:var(--bg);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}
+.panel h3{font-size:24px}.panel dl{margin:0;display:grid;gap:10px}.panel dt{font-size:13px;color:var(--mute)}.panel dd{margin:0;font-weight:600}
+.panel a{color:var(--acc)}
+.ladder{display:flex;gap:6px;margin-top:14px}.ladder i{flex:1;height:8px;border-radius:4px;background:var(--line)}.ladder i.on{background:var(--acc)}
+@media(max-width:700px){.tabs{grid-template-columns:1fr}.panel{grid-template-columns:1fr}}
+</style>
+<section class="band" id="options"><div class="wrap">
+<h2>Three ways to use this</h2><p>From a quick win to a bold move. Each one builds on the last.</p>
+<div class="tabs" role="tablist" aria-label="Options"><button role="tab" id="t0" aria-selected="true" data-i="0"><small>Quick win</small>A northwest Bangladesh pilot</button><button role="tab" id="t1" aria-selected="false" data-i="1"><small>Scalable</small>A Sri Lanka precision package</button><button role="tab" id="t2" aria-selected="false" data-i="2"><small>Bold</small>One regional water-productivity story</button></div>
+<div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+</div></section>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+.cta{background:var(--soft);border-radius:14px;padding:20px}
+.cta p{margin:0 0 12px}.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{border:1.5px solid var(--acc);border-radius:999px;padding:9px 14px;text-decoration:none;font-weight:600;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center}
+#sources ol{font-size:14px;color:var(--mute);padding-left:1.4em;max-width:none}#sources li{margin-bottom:8px;overflow-wrap:anywhere}#sources li:target{background:var(--soft);color:var(--ink);border-radius:6px}
+@media(max-width:700px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about"><div>
+<h2>About the author</h2>
+<p>I research water as a security issue. My live, fully sourced response to the conference is <a href="https://ari-ummanath.github.io/portfolios/below-the-waterline/">Below the Waterline</a>, which includes Strata, a simulation of water insecurity across 5,000 years. I have also written for ASPI's <a href="https://www.aspi.org.au/strategist-posts/women-are-integral-to-closing-australias-defence-workforce-gap/">The Strategist</a>.</p>
+<p><b>Arpitha (Ari) Ummanath</b><br>Policy researcher | Australian National University<br><a href="https://ari-ummanath.github.io/portfolios/">Portfolio</a> | <a href="https://www.linkedin.com/in/arpitha-u-62549a2ba/">LinkedIn</a></p>
+</div><div class="cta"><p><b>Next step.</b> I&#x27;d be glad to develop any of these options into a fuller paper. Fifteen minutes would be enough to hear which is most useful to you.</p>
+<div class="links"><a href="https://ari-ummanath.github.io/portfolios/">Portfolio</a><a href="https://www.linkedin.com/in/arpitha-u-62549a2ba/">LinkedIn</a><a href="https://ari-ummanath.github.io/portfolios/below-the-waterline/">Below the Waterline</a></div></div></div></section>
+<section class="band" id="sources"><div class="wrap"><h2>Sources</h2><p class="note">Select a number in the text to jump to its source.</p><ol><li id="s1">Bayer, "Bayer Introduces Agricultural System for Direct-Seeded Rice with Potential to Reduce Greenhouse Gas Emissions and Water Use by up to 40 Percent," press release, October 16, 2023, <a href="https://www.bayer.com/media/en-us/bayer-introduces-agricultural-system-for-direct-seeded-rice-with-potential-to-reduce-greenhouse-gas-emissions-and-water-use-by-up-to-40-percent/">bayer.com</a>.</li><li id="s2">Sharif Ahmed, Humnath Bhandari, and Virender Kumar, <i>Barriers to the Adoption of Climate-Smart Dry Direct-Seeded Rice Systems in Bangladesh</i> (Los Baños: International Rice Research Institute, 2025), <a href="https://hdl.handle.net/10568/179296">hdl.handle.net</a>.</li><li id="s3">Muhammad Ashraful Habib et al., "The Role of Direct-Seeded Rice in Promoting Sustainable Agriculture and Improving the Livelihood of Bangladeshi Farmers," International Rice Research Institute, 2024, <a href="https://www.irri.org/news-and-events/news/role-direct-seeded-rice-promoting-sustainable-agriculture-and-improving">irri.org</a>.</li><li id="s4">International Rice Research Institute, "Farmers' Perception Meeting and Field Day on Mechanized Dry-Seeded Aman Rice," October 16, 2024, <a href="https://news.irri.org/2024/10/farmers-perception-meeting-and-field.html">news.irri.org</a>.</li><li id="s5">Rice Research and Development Institute, Department of Agriculture Sri Lanka, "Crop Establishment," accessed December 15, 2026, <a href="https://doa.gov.lk/rrdi_cropestablishment_sowing/">doa.gov.lk</a>.</li><li id="s6">Rice Research and Development Institute, Department of Agriculture Sri Lanka, "Wet Seeding," accessed December 15, 2026, <a href="https://doa.gov.lk/rrdi_cropestablishment_sowing_directsowing_wetseeding">doa.gov.lk</a>.</li><li id="s7">Rice Research and Development Institute, Department of Agriculture Sri Lanka, "Zero Tillage," accessed December 15, 2026, <a href="https://doa.gov.lk/?p=24573">doa.gov.lk</a>.</li><li id="s8">Sukanta Halder, "Govt Eases Rules to Encourage Hybrid Rice Cultivation," <i>The Daily Star</i>, July 31, 2025, <a href="https://www.thedailystar.net/business/news/govt-eases-rules-encourage-hybrid-rice-cultivation-3952881">thedailystar.net</a>.</li><li id="s9">Bayer, "Bayer in Bangladesh," accessed December 15, 2026, <a href="https://www.bayer.com/ko/node/4216">bayer.com</a>.</li><li id="s10">Bayer, "Agriculture's Role in Combating Water Scarcity," accessed December 15, 2026, <a href="https://www.bayer.com/en/agriculture/agriculture-water-target">bayer.com</a>.</li></ol></div></section>
+<script>{
+const O=[{"kind": "Quick win", "title": "A northwest Bangladesh pilot", "what": "Pair Bayer hybrid seed with direct-seeding support in the drought-prone northwest, where falling groundwater makes the water-saving case easy to show. IRRI's existing training work there cuts the start-up cost.<a class=\"fn\" href=\"#s3\" aria-label=\"Source 3\">3<\/a>", "why": "It reuses the India model where conditions are closest.", "first": "Pick one district with deep-well irrigation and a willing seed distributor.", "effort": "One season"}, {"kind": "Scalable", "title": "A Sri Lanka precision package", "what": "Bundle weed management advice and access to row seeders for farmers who already broadcast.", "why": "It meets the two barriers Sri Lanka's own Department of Agriculture names.<a class=\"fn\" href=\"#s6\" aria-label=\"Source 6\">6<\/a><a class=\"fn\" href=\"#s7\" aria-label=\"Source 7\">7<\/a>", "first": "Map which districts have the most broadcast area and the fewest seeders.", "effort": "One to two seasons"}, {"kind": "Bold", "title": "One regional water-productivity story", "what": "Report results from India, Bangladesh and Sri Lanka together against Bayer's rice water-productivity target.<a class=\"fn\" href=\"#s10\" aria-label=\"Source 10\">10<\/a>", "why": "It makes the region the company's flagship proof that saving water pays.", "first": "Agree one shared metric across the three country teams.", "effort": "Ongoing"}];
+const P=document.getElementById('panel'),B=[...document.querySelectorAll('.tabs button')];
+const esc=s=>s;
+function show(i){const o=O[i];B.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+P.innerHTML='<div><h3>'+o.title+'</h3><p>'+o.what+'</p><div class="ladder" aria-hidden="true">'+[0,1,2].map(k=>'<i class="'+(k<=i?'on':'')+'"></i>').join('')+'</div></div><dl><dt>Why it works</dt><dd>'+o.why+'</dd><dt>First step</dt><dd>'+o.first+'</dd><dt>Effort</dt><dd>'+o.effort+'</dd></dl>';}
+B.forEach((b,i)=>{b.addEventListener('click',()=>show(i));b.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){const n=(i+(ev.key==='ArrowRight'?1:2))%3;B[n].focus();show(n);}});});
+show(0);
+}</script>
+</body></html>

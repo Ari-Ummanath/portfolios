@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Water risk, political risk</title>
+<meta name="claude:search" content="A one-page interactive brief on where water stress becomes political risk for a global brewer. Readers see a 30-second summary, a cautionary case and a stewardship case, a four-step screening method, and three clickable options. Illustrated with a watershed feeding a brewery and a town.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f12);--ink:light-dark(#121417,#eef0f2);--mute:light-dark(#555b63,#a7adb5);--line:light-dark(#e3e5e8,#262a30);--field:light-dark(#e39a1a,#5a3a0a);--fink:#1a1206;--acc:light-dark(#0d6e9b,#7cc6ea);--soft:light-dark(#fff4dc,#1c1710)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+a{color:var(--acc)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
+.fn{font-size:11px;vertical-align:super;text-decoration:none;font-weight:600;padding:0 2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<style>
+.hero{background:var(--field);color:var(--fink);padding-block:clamp(40px,7vw,96px)}.hero>div{max-width:900px}
+.hero .who{font-size:14px;opacity:.85;margin:0 0 14px}
+.hero h1{font-size:clamp(34px,5.4vw,60px);margin-bottom:.35em}
+.hero .lead{font-size:18px;max-width:34em;margin:0 0 18px}
+.hero svg{width:100%;height:auto;display:block;border-radius:14px}
+.read{display:inline-flex;gap:10px;flex-wrap:wrap}
+.read a{background:var(--fink);color:var(--field);padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.read a.alt{background:transparent;color:var(--fink);border:1.5px solid var(--fink)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:8px}nav a:hover,nav a:focus-visible{background:var(--soft)}
+</style>
+<header class="band hero"><div>
+<p class="who">Brief · Prepared for AB InBev · Arpitha (Ari) Ummanath · December 2026</p>
+<h1>Where water risk becomes political risk.</h1>
+<p class="lead">AB InBev&#x27;s 2030 goals frame water as supply-chain resilience.<a class="fn" href="#s1" aria-label="Source 1">1</a> Stewardship already measures availability and quality. A security lens adds a third measure: where water stress could turn communities, regulators or governments against a site.</p>
+<div class="read"><a href="#tldr">30-second version</a><a class="alt" href="#options">Jump to the three options</a></div>
+</div></header>
+<nav class="scroll" aria-label="Sections"><a href="#tldr">In 30 seconds</a><a href="#cases">Evidence</a><a href="#method">Method</a><a href="#options">Options</a><a href="#sources">Sources</a></nav>
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.tl ul{margin:0;padding-left:1.1em}.tl li{margin-bottom:.55em}
+.stats{display:grid;gap:12px}
+.stat{background:var(--soft);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:700 clamp(28px,3.6vw,40px)/1 'Space Grotesk',sans-serif;color:var(--acc);margin-bottom:6px}
+.stat span{font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.tl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="tldr"><div class="wrap tl"><div><h2>In 30 seconds</h2><ul><li>In 2020, 76.1% of Mexicali voters rejected a US$1.4 billion brewery that held its permits. Local trust decided the outcome, not legal compliance.<a class="fn" href="#s2" aria-label="Source 2">2</a><a class="fn" href="#s4" aria-label="Source 4">4</a></li><li>AB InBev&#x27;s own Western Cape work, 3.3 billion litres restored since 2015, shows how stewardship earns support before a crisis.<a class="fn" href="#s5" aria-label="Source 5">5</a></li><li>Public tools already forecast water-related conflict 12 months ahead across Africa, the Middle East and Asia, and can be matched against AB InBev&#x27;s sites.<a class="fn" href="#s6" aria-label="Source 6">6</a></li><li>Three options: a one-off screen, a political-risk field in the quarterly review, and community water dialogues before expansion.</li></ul></div><div class="stats"><div class="stat"><b>76.1%</b><span>of Mexicali voters rejected a permitted brewery<a class="fn" href="#s2" aria-label="Source 2">2</a></span></div><div class="stat"><b>US$900m</b><span>already spent when it stopped<a class="fn" href="#s3" aria-label="Source 3">3</a></span></div><div class="stat"><b>3.3bn L</b><span>restored by AB InBev in the Western Cape since 2015<a class="fn" href="#s5" aria-label="Source 5">5</a></span></div></div></div></section>
+<style>
+section h2{font-size:clamp(24px,3vw,32px)}
+section p{max-width:68ch}
+section:nth-of-type(even){background:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.bars{display:grid;gap:10px;max-width:760px;margin:14px 0}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bt{height:22px;background:var(--line);border-radius:6px;overflow:hidden}.bt i{display:block;height:100%;background:var(--acc)}
+.bv{font-weight:600;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="cases"><div class="wrap"><h2>Brewing has already seen both sides of water politics.</h2><ul><li><b>Mexicali, 2020: a cautionary case.</b> Voters rejected a brewery Constellation Brands was building in a drought-prone border region.<a class="fn" href="#s2" aria-label="Source 2">2</a> It was about 70% complete, with around US$900 million invested.<a class="fn" href="#s3" aria-label="Source 3">3</a> Constellation said it held all required permits and would use under 1% of local water, but the government said it would not issue the remaining water permits.<a class="fn" href="#s4" aria-label="Source 4">4</a></li><li><b>Western Cape: stewardship that builds goodwill.</b> Since 2015, AB InBev and partners have restored 3.3 billion litres of water and cleared 1,367 hectares of non-native vegetation.<a class="fn" href="#s5" aria-label="Source 5">5</a></li></ul></div></section><section class="band" id="method"><div class="wrap"><h2>Four steps to find the sites where both risks are high</h2><p>The Water, Peace and Security Partnership's Global Early Warning Tool forecasts violent conflict 12 months ahead across Africa, the Middle East, and South and Southeast Asia. It has captured 86% of future conflicts, though it is more accurate for ongoing conflicts than emerging ones.<a class="fn" href="#s6" aria-label="Source 6">6</a> AB InBev's watershed partnership with WWF covers high-risk landscapes in African markets inside that range.<a class="fn" href="#s7" aria-label="Source 7">7</a></p><ul><li><b>List</b> the priority high-risk sites.</li><li><b>Match</b> each site with conflict forecasts and local warning signs: protests, permit disputes, upcoming elections.</li><li><b>Score</b> each site on water stress and on political risk.</li><li><b>Flag</b> the sites high on both, where a stewardship gap is most likely to become a security problem.</li></ul></div></section>
+<style>
+#options{background:var(--field);color:var(--fink)}
+#options a{color:var(--fink)}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.tabs button{font:600 16px/1.3 'Space Grotesk',sans-serif;text-align:left;padding:14px 16px;min-height:44px;border-radius:12px;border:1.5px solid var(--fink);background:transparent;color:var(--fink);cursor:pointer}
+.tabs button small{display:block;font:500 13px Inter,sans-serif;opacity:.85;margin-bottom:4px}
+.tabs button[aria-selected=true]{background:var(--fink);color:var(--field)}
+.tabs button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.panel{background:var(--bg);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}
+.panel h3{font-size:24px}.panel dl{margin:0;display:grid;gap:10px}.panel dt{font-size:13px;color:var(--mute)}.panel dd{margin:0;font-weight:600}
+.panel a{color:var(--acc)}
+.ladder{display:flex;gap:6px;margin-top:14px}.ladder i{flex:1;height:8px;border-radius:4px;background:var(--line)}.ladder i.on{background:var(--acc)}
+@media(max-width:700px){.tabs{grid-template-columns:1fr}.panel{grid-template-columns:1fr}}
+</style>
+<section class="band" id="options"><div class="wrap">
+<h2>Three ways to use this</h2><p>From a quick win to a bold move. Each one builds on the last.</p>
+<div class="tabs" role="tablist" aria-label="Options"><button role="tab" id="t0" aria-selected="true" data-i="0"><small>Quick win</small>A one-off screen of priority sites</button><button role="tab" id="t1" aria-selected="false" data-i="1"><small>Scalable</small>Political risk in the quarterly review</button><button role="tab" id="t2" aria-selected="false" data-i="2"><small>Bold</small>Community water dialogues before expansion</button></div>
+<div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+</div></section>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+.cta{background:var(--soft);border-radius:14px;padding:20px}
+.cta p{margin:0 0 12px}.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{border:1.5px solid var(--acc);border-radius:999px;padding:9px 14px;text-decoration:none;font-weight:600;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center}
+#sources ol{font-size:14px;color:var(--mute);padding-left:1.4em;max-width:none}#sources li{margin-bottom:8px;overflow-wrap:anywhere}#sources li:target{background:var(--soft);color:var(--ink);border-radius:6px}
+@media(max-width:700px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about"><div>
+<h2>About the author</h2>
+<p>I research water as a security issue. My live, fully sourced response to the conference is <a href="https://ari-ummanath.github.io/portfolios/below-the-waterline/">Below the Waterline</a>, which includes Strata, a simulation of water insecurity across 5,000 years. I have also written for ASPI's <a href="https://www.aspi.org.au/strategist-posts/women-are-integral-to-closing-australias-defence-workforce-gap/">The Strategist</a>.</p>
+<p><b>Arpitha (Ari) Ummanath</b><br>Policy researcher | Australian National University<br><a href="https://ari-ummanath.github.io/portfolios/">Portfolio</a> | <a href="https://www.linkedin.com/in/arpitha-u-62549a2ba/">LinkedIn</a></p>
+</div><div class="cta"><p><b>Next step.</b> I&#x27;d be glad to run the quick-win screen on a sample of sites. Fifteen minutes would be enough to agree which sites matter most.</p>
+<div class="links"><a href="https://ari-ummanath.github.io/portfolios/">Portfolio</a><a href="https://www.linkedin.com/in/arpitha-u-62549a2ba/">LinkedIn</a><a href="https://ari-ummanath.github.io/portfolios/below-the-waterline/">Below the Waterline</a></div></div></div></section>
+<section class="band" id="sources"><div class="wrap"><h2>Sources</h2><p class="note">Select a number in the text to jump to its source.</p><ol><li id="s1">AB InBev, "AB InBev Publishes 2030 Sustainability Goals, Aiming to Strengthen Supply-Chain Resilience," accessed December 15, 2026, <a href="https://www.ab-inbev.com/news-media/news-stories/ab-in-bev-publishes-2030-sustainability-goals-aiming-to-strengthen-supply-chain-resilience">ab-inbev.com</a>.</li><li id="s2">"Mexican City Rejects Plans for Giant US-Owned Brewery amid Water Shortages," <i>The Guardian</i>, March 24, 2020, <a href="https://www.pressreader.com/usa/the-guardian-usa/20200324/281560882881585">pressreader.com</a>.</li><li id="s3">"Mexicali Vetoes Constellation's USD 1.4 Billion Brewery," <i>Brauwelt International</i>, April 2, 2020, <a href="https://brauwelt.com/en/international-report/the-americas/641354-mexicali-vetoes-constellation’s-usd-1-4-billion-brewery">brauwelt.com</a>.</li><li id="s4">"Constellation Brands: Referendum in Mexicali Tears Down Plans to Build Brewery in Mexico," Business & Human Rights Resource Centre, March 24, 2020, <a href="https://www.business-humanrights.org/en/constellation-brandsreferendum-in-mexicali-tears-down-plans-to-build-brewery-in-mexico">business-humanrights.org</a>.</li><li id="s5">AB InBev, "Cheers to Nature: AB InBev Showcases Stewardship Initiatives Improving Water Availability and Efficiency," March 27, 2025, <a href="https://www.ab-inbev.com/news-media/news-stories/cheers-to-nature-ab-in-bev-showcases-stewardship-initiatives-improving-water-availability-and-efficiency-worldwide">ab-inbev.com</a>.</li><li id="s6">World Resources Institute, "Global Early Warning Tool," Water, Peace &amp; Security Partnership, accessed December 15, 2026, <a href="https://www.wri.org/initiatives/water-peace-security-partnership/global-early-warning-tool">wri.org</a>.</li><li id="s7">WWF-UK, "WWF and AB InBev Partnership," accessed December 15, 2026, <a href="https://wwf.org.uk/node/41661">wwf.org.uk</a>.</li><li id="s8">"How AB InBev Is Making Beer Production More Sustainable," <i>Sustainability Magazine</i>, accessed December 15, 2026, <a href="https://sustainabilitymag.com/news/how-ab-inbev-is-making-beer-production-more-sustainable">sustainabilitymag.com</a>.</li></ol></div></section>
+<script>{
+const O=[{"kind": "Quick win", "title": "A one-off screen of priority sites", "what": "A desk study using the four steps above, delivered in weeks, showing which sites are high on both water stress and political risk.", "why": "It turns an abstract risk into a short, ranked list.", "first": "Run the screen on a sample of five priority sites.", "effort": "Weeks"}, {"kind": "Scalable", "title": "Political risk in the quarterly review", "what": "AB InBev already reviews operational water risk every quarter using external data.<a class=\"fn\" href=\"#s8\" aria-label=\"Source 8\">8<\/a> Adding a political-risk field keeps the picture current at little extra cost.", "why": "It uses a process that already exists.", "first": "Add three indicators to the next quarterly review.", "effort": "One quarter"}, {"kind": "Bold", "title": "Community water dialogues before expansion", "what": "Mexicali shows that permits are not the same as consent. Holding local water dialogues before new investment in high-risk areas turns shared local risk and responsibility, the idea AB InBev set out at the 2026 UN Water Conference, into a practice.", "why": "It gives AB InBev a leading voice on water and peace.", "first": "Pilot one dialogue at a planned expansion site.", "effort": "1\u20132 years"}];
+const P=document.getElementById('panel'),B=[...document.querySelectorAll('.tabs button')];
+const esc=s=>s;
+function show(i){const o=O[i];B.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+P.innerHTML='<div><h3>'+o.title+'</h3><p>'+o.what+'</p><div class="ladder" aria-hidden="true">'+[0,1,2].map(k=>'<i class="'+(k<=i?'on':'')+'"></i>').join('')+'</div></div><dl><dt>Why it works</dt><dd>'+o.why+'</dd><dt>First step</dt><dd>'+o.first+'</dd><dt>Effort</dt><dd>'+o.effort+'</dd></dl>';}
+B.forEach((b,i)=>{b.addEventListener('click',()=>show(i));b.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){const n=(i+(ev.key==='ArrowRight'?1:2))%3;B[n].focus();show(n);}});});
+show(0);
+}</script>
+</body></html>
