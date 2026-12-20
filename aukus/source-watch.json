@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-29T09:00:00+11:00",
+  "last_checked": "2026-12-21T09:00:00+11:00",
   "regulatory_currency": "ITAR §126.7 final rule — 30 Dec 2025",
   "method": "Content spot-check via Claude (Cowork): the six pages, plus eCFR, were re-checked by a scheduled weekly review and their key facts compared against the cited claims on this site. This cloud environment cannot make raw outbound requests for a byte-level hash; see monitor.py for a portable script that does a true SHA-256 check when run somewhere with normal internet access (e.g. your own machine).",
   "sources": [
@@ -8,16 +8,16 @@
       "label": "Excluded Technology List (22 CFR Pt 126, Supp. 2)",
       "url": "https://www.law.cornell.edu/cfr/text/22/appendix-Supplement_No_2_to_part_126",
       "status": "current",
-      "note": "Reachable; Cornell still lists only 89 FR 67291 (20 Aug 2024) for Supplement No. 2. No 2026 Federal Register rule found amending the ETL (2026 ITAR rules to 1 Oct 2026, incl. FR Docs 2026-19404, 2026-20079 and 2026-20082, amend other parts only).",
-      "last_checked": "2026-11-29T09:00:00+11:00"
+      "note": "No Federal Register rule found amending Supplement No. 2 (ETL). The 21 Dec 2026 interim final rule (FR Doc 2026-25902, effective 1 Jun 2027) amends USML categories and §126.9 only. Cornell LII could not be fetched on 21 Dec 2026; it last listed only 89 FR 67291 (20 Aug 2024).",
+      "last_checked": "2026-12-21T09:00:00+11:00"
     },
     {
       "id": "fr_final",
       "label": "ITAR §126.7 final rule (90 FR 61053)",
       "url": "https://www.federalregister.gov/documents/2025/12/30/2025-23998/international-traffic-in-arms-regulations-exemption-for-defense-trade-and-cooperation-among",
       "status": "current",
-      "note": "Final rule effective on publication, 30 Dec 2025. No 2026 Federal Register rule found amending §126.7 (re-checked 29 Nov 2026).",
-      "last_checked": "2026-11-29T09:00:00+11:00"
+      "note": "Final rule effective on publication, 30 Dec 2025. No correction or later rule amending §126.7 found (re-checked 21 Dec 2026; FR Doc 2026-25902 amends §126.9, not §126.7).",
+      "last_checked": "2026-12-21T09:00:00+11:00"
     },
     {
       "id": "fr_interim",
@@ -32,8 +32,8 @@
       "label": "Australia — licence-free environment (5 criteria)",
       "url": "https://www.defence.gov.au/business-industry/exporting/applications-pre-notifications/licence-free-environment",
       "status": "current",
-      "note": "Five access criteria (end-user, location, not-excluded, registration, pre-notification) confirmed unchanged. Page could not be fetched on 15 or 29 Nov 2026, so this reflects the 1 Nov 2026 check.",
-      "last_checked": "2026-11-01T09:00:00+11:00"
+      "note": "Five access criteria (end-user, location, not-excluded, registration, pre-notification via MADE portal) confirmed unchanged on 21 Dec 2026. Page shows no registered-user count.",
+      "last_checked": "2026-12-21T09:00:00+11:00"
     },
     {
       "id": "dec_changes",
